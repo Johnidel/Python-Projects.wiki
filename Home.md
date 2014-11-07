@@ -7,8 +7,8 @@ Tier 1:
 - We need collision detection and response(walls/attacks). Simple minded start would be go towards location on the screen, then when you hit a wall go/left right. Could be alright to start with.
 
 Tier 2:
-- Better pathfinding for guards. Now, what I envision for this is a grided map, where walls are checked off. We can possibly use A* pathfinding algorithm or an alternative algorithm.
-
+- Better pathfinding for guards. Now, what I envision for this is a grided map, where walls are checked off. We can possibly use A* pathfinding algorithm or an alternative algorithm. Imagine gray is walls, red is guards, blue is player. Feel free to read up on A* [here](http://en.wikipedia.org/wiki/A*_search_algorithm).
+![](http://i.imgur.com/ZcfAvZf.png)
 - Better graphics!
 - Plot! What exactly are we doing in this building? What should we get points for?
 - Gameplay! How many lives do we get? How does scoring work? Optional objectives? etc?
