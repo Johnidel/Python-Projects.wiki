@@ -8,6 +8,7 @@ Tier 1:
 
 Tier 2:
 - Better pathfinding for guards. Now, what I envision for this is a grided map, where walls are checked off. We can possibly use A* pathfinding algorithm or an alternative algorithm.
+
 - Better graphics!
 - Plot! What exactly are we doing in this building? What should we get points for?
 - Gameplay! How many lives do we get? How does scoring work? Optional objectives? etc?
@@ -22,3 +23,4 @@ Tier 3:
 - MORE LEVELS!!
 - Feel free to add more stuff in.
 
+![](http://i.imgur.com/gS73WHY.png)
