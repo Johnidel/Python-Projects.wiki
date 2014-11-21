@@ -1,7 +1,7 @@
 Okay team lets start this out by laying out what needs to be done. I'll rank them in order from most to least importance(order that they should be addressed.
 ## **Tier 1:**
 - Graphics for walls/floors/people/bodies/etc(Can be simple to start with but beetter to start with images then with shapes in my opinion)
-- We need a a "guard" class. Each instance will store location/direction/patrol route etc)
+- <strike>We need a a "guard" class. Each instance will store location/direction/patrol route etc)</strike>
 - Program "vision" for guards(Mainly the area)
 - AI for guard class(when will he move, where will he move)
 - We need collision detection and response(walls/attacks). Simple minded start would be go towards location on the screen, then when you hit a wall go/left right. Could be alright to start with.
