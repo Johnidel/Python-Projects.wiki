@@ -1,0 +1,9 @@
+Alright so here is a master list of everything that is left for the core game from a programming standpoint. Hopefully we can work on music/visuals/cool stuff after we get this done.
+### TODO:
+* Program player attacks. If someone hits a button while by a guard and is not seen, it kills the guard and leaves a body on the ground. (We need a body class)
+*Body class, make the dead bodies moveable. T here are a couple ways to do that:1. Hold a button that moves the body with the player while it remains on the ground 2. Lets the person pick up the body and drop it somewhere with the use of the button. While he's holding the body make him slower/alter the image. 
+* Guard response to bodies/players(need triangle collision detection first). If he sees a body, go to investigate it. If he sees a player, alarm all guards and path to player. Implementation should be easy after collision detection id done
+* We need the person to steal something decide on the "key" thing brandon was talking about.
+* Level switching/winning the game/losing the game.
+* Sound(hopefully). Ambient sound as well as alarm sound/attack sound/lose sound/menu music/etc.
+* Doors. They should interrupt my raytracing/pathfinding so long as they are coded as walls that are moveable. (Maybe could use inheritance? I will look into doors after we get a playable model)
