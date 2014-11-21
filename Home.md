@@ -4,10 +4,10 @@ Okay team lets start this out by laying out what needs to be done. I'll rank the
 - <strike>We need a a "guard" class. Each instance will store location/direction/patrol route etc)</strike>
 - Program "vision" for guards(Mainly the area)
 - AI for guard class(when will he move, where will he move)
-- We need collision detection and response(walls/attacks). Simple minded start would be go towards location on the screen, then when you hit a wall go/left right. Could be alright to start with.
+-<strike> We need collision detection and response(walls/attacks). Simple minded start would be go towards location on the screen, then when you hit a wall go/left right. Could be alright to start with. </strike>
 
 ## **Tier 2:**
-- Better pathfinding for guards. Now, what I envision for this is a grided map, where walls are checked off. We can possibly use A* pathfinding algorithm or an alternative algorithm. Imagine gray is walls, red is guards, blue is player. Feel free to read up on A* [here](http://en.wikipedia.org/wiki/A*_search_algorithm).
+- <strike>Better pathfinding for guards. Now, what I envision for this is a grided map, where walls are checked off. We can possibly use A* pathfinding algorithm or an alternative algorithm. Imagine gray is walls, red is guards, blue is player. Feel free to read up on A* [here](http://en.wikipedia.org/wiki/A*_search_algorithm).</strike>
 ![](http://i.imgur.com/ZcfAvZf.png)
 - Better graphics!
 - Plot! What exactly are we doing in this building? What should we get points for?
