@@ -5,11 +5,11 @@ Max: Write a method that takes two paremeters, one being a triangle and the othe
 Brandon: Graphics & levels. Levels should be a folder that contains some form of a list of coordinates for rectangles on each line. Then guards with a list of paths/ initial position with variables speed, range, and fov. It works better if rects don't overlap eachother but if they do it's okay. Each number should be a multiple of 16.  
 Looks like this(you can adjust it just make sure format is uniform for all levels):
 Rects
-#Top left x | top left y | width | height
+/Top left x | top left y | width | height
 0 352 368 32
 
 Guards
-#Path points|speed range fov(angle)
+/Path points|speed range fov(angle)
 700 100,900 100,900 300,700 300|5 150 60
 
 If you guys want to try to implement them so they run in the code go for it, otherwise I can take care of it.
