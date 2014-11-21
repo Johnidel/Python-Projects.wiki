@@ -14,5 +14,7 @@ Form: **Path points|speed range fov(angle)**
 
 700 100,900 100,900 300,700 300|5 150 60
 
+There should be something in the middle, maybe a line of dashes to distinguish guards and rects
+
 If you guys want to try to implement them so they run in the code go for it, otherwise I can take care of it.
 
