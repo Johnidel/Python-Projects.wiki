@@ -8,4 +8,4 @@ Alright so here is a master list of everything that is left for the core game fr
 * We need the person to steal something decide on the "key" thing brandon was talking about.
 * Level switching/winning the game/losing the game.
 * Sound(hopefully). Ambient sound as well as alarm sound/attack sound/lose sound/menu music/etc.
-* Doors. They should interrupt my raytracing/pathfinding so long as they are coded as walls that are moveable. (Maybe could use inheritance? I will look into doors after we get a playable model)
+* Doors. They shouldn't interrupt my raytracing/pathfinding so long as they are coded as walls that are moveable. (Maybe could use inheritance? I will look into doors after we get a playable model)
