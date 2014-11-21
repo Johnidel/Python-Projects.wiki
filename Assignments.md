@@ -6,10 +6,12 @@ Brandon: Graphics & levels. Levels should be a folder that contains some form of
 Looks like this(you can adjust it just make sure format is uniform for all levels):
 Rects
 Form: **Top left x | top left y | width | height**
+
 0 352 368 32
 
 Guards
 Form: **Path points|speed range fov(angle)**
+
 700 100,900 100,900 300,700 300|5 150 60
 
 If you guys want to try to implement them so they run in the code go for it, otherwise I can take care of it.
