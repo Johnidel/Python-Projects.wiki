@@ -10,6 +10,7 @@ Alright so here is a master list of everything that is left for the core game fr
 * Sound(hopefully). Ambient sound as well as alarm sound/attack sound/lose sound/menu music/etc.
 * Doors. They shouldn't interrupt my raytracing/pathfinding so long as they are coded as walls that are moveable. (Maybe could use inheritance? I will look into doors after we get a playable model)
 * Flashlights. Doable but I can't find a way to render gradients that doesn't eat up cpu usage. I'll have to look into it.
+* Pathfinding performance. Essentially what we can do is make a less efficient algorithm by limiting the time it can run. The result will be a non-optimal path, but the path finding should work near flawlessly and the performance won't suffer. I think a non-perfect path is worth it for the performance. (I can't find a way to make the algorithm more efficient in itself).
 * Add more features here if you'd like
 
 ### BUGS
