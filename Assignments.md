@@ -4,6 +4,8 @@ Max: Write a method that takes two paremeters, one being a triangle and the othe
 
 Brandon: Graphics & levels. Levels should be a folder that contains some form of a list of coordinates for rectangles on each line. Then guards with a list of paths/ initial position with variables speed, range, and fov. It works better if rects don't overlap eachother but if they do it's okay. Each number should be a multiple of 16.  
 Looks like this(you can adjust it just make sure format is uniform for all levels):
+
+[HERE](https://gist.github.com/Johnidel/a26d941a4175066ddfe4)
 Rects
 Form: **Top left x | top left y | width | height**
 
