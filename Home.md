@@ -1,3 +1,4 @@
+# [BRANDON](https://gist.github.com/Johnidel/a1f7ad019eb2e6cb036d)
 Okay team lets start this out by laying out what needs to be done. I'll rank them in order from most to least importance(order that they should be addressed.
 ## **Tier 1:**
 - Graphics for walls/floors/people/bodies/etc(Can be simple to start with but beetter to start with images then with shapes in my opinion)
